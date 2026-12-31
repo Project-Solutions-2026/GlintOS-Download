@@ -1,7 +1,7 @@
 body:
 - type: markdown
   attributes:
-    value: This covers the included programs, Get Apps, retro games and Windows programs in Bottles. Everything posted here is public. Leave out your name, address, email, serial numbers, passwords and recovery keys, and check pictures before you add them.
+    value: This covers the included programs, Get Apps, games and Windows programs in Bottles. Everything posted here is public. Leave out your name, address, email, serial numbers, passwords and recovery keys, and check pictures before you add them.
 - type: input
   id: app
   attributes:
