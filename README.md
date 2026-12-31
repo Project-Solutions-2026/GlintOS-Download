@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>A private desktop operating system for people who already know Windows.</strong><br>
-  Version 0.3, early test release. Free to download and use.
+  GlintOS 0.3, Build 1. Early test release. Free to download and use.
 </p>
 
 ---
@@ -30,6 +30,8 @@ There is no account to create, no usage data collected by GlintOS and no adverti
 - [System requirements](#system-requirements)
 - [Download](#download)
 - [Trying and installing GlintOS](#trying-and-installing-glintos)
+- [Updates](#updates)
+- [Community and support](#community-and-support)
 - [Known limitations](#known-limitations)
 - [Questions](#questions)
 - [Licences and credits](#licences-and-credits)
@@ -172,6 +174,8 @@ GlintOS does not run on ARM computers or on Macs with Apple silicon.
 
 ## Download
 
+> **Build 1 is being prepared.** The commands below will start working when it is published on the [Releases](https://github.com/Project-Solutions-2026/GlintOS-Download/releases) page.
+
 GlintOS is downloaded from the command line. The file is 5.4 GB and is supplied in three parts, which the commands below fetch and join. Allow about 12 GB of free space while this is done.
 
 ### Windows 10 and Windows 11
@@ -187,7 +191,7 @@ cd Downloads
 **Step 2.** Download the three parts. If the connection drops, run the same command again and it continues from where it stopped.
 
 ```
-curl.exe -L -f -C - --retry 5 -O "https://github.com/Project-Solutions-2026/GlintOS-Download/releases/download/v0.3.0/GlintOS-0.3-amd64.iso.part0[0-2]"
+curl.exe -L -f -C - --retry 5 -O "https://github.com/Project-Solutions-2026/GlintOS-Download/releases/download/v0.3.0-build1/GlintOS-0.3-amd64.iso.part0[0-2]"
 ```
 
 **Step 3.** Join the parts into one file.
@@ -208,7 +212,7 @@ Open a terminal and run:
 
 ```
 cd ~/Downloads
-curl -L -f -C - --retry 5 -O "https://github.com/Project-Solutions-2026/GlintOS-Download/releases/download/v0.3.0/GlintOS-0.3-amd64.iso.part0[0-2]"
+curl -L -f -C - --retry 5 -O "https://github.com/Project-Solutions-2026/GlintOS-Download/releases/download/v0.3.0-build1/GlintOS-0.3-amd64.iso.part0[0-2]"
 cat GlintOS-0.3-amd64.iso.part00 GlintOS-0.3-amd64.iso.part01 GlintOS-0.3-amd64.iso.part02 > GlintOS-0.3-amd64.iso
 ```
 
@@ -216,11 +220,7 @@ Calculate the checksum with `sha256sum GlintOS-0.3-amd64.iso` on Linux, or `shas
 
 ### Checking the download
 
-The result must match this line exactly:
-
-```
-cdc5dbd554bec2bcaf5b6dea6fe74c3d372515fc9d9cc735a9a0b4e563945a4a
-```
+The result must match the checksum shown here when Build 1 is published.
 
 If it matches, the three `.part` files can be deleted. If it does not, the download is damaged or incomplete. Delete the files and start again, and do not install from them.
 
@@ -262,15 +262,56 @@ GlintOS can be tested in VirtualBox. Create a machine with the type Ubuntu (64-b
 
 ---
 
+## Updates
+
+Once GlintOS is installed, new versions arrive through the system. There is no need to download the ISO again.
+
+| What is updated | Where it comes from | How it is installed |
+| --- | --- | --- |
+| Security fixes for the system | Ubuntu | Automatically, once a day |
+| Brave | Brave | Automatically, once a day |
+| Everything else in the system | Ubuntu | From Get Apps, when you choose |
+| GlintOS's own parts: the desktop design, start menu, Control Panel, Welcome Centre and privacy settings | Project Solutions, through GitHub | From Get Apps, when you choose |
+| Apps added from Flathub | Flathub | From Get Apps, when you choose |
+
+GlintOS never restarts the computer by itself to finish an update.
+
+Every GlintOS update carries a digital signature, and the computer refuses one that has been altered or did not come from Project Solutions. The update address can only supply GlintOS's own parts. It cannot replace the browser, the system or any other program.
+
+## Community and support
+
+Feedback decides what is worked on next. [Discussions](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions) is divided into sections, and most have a short form with the questions that help, so there is no need to know what to write.
+
+| Section | What it is for |
+| --- | --- |
+| [Help and questions](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/help-and-questions) | Asking for help with anything, however basic |
+| [Installing and starting](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/installing-and-starting) | USB sticks, start-up, the installer and disk encryption |
+| [First impressions](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/first-impressions) | An honest view after the first hour, day or week |
+| [Hardware reports](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/hardware-reports) | What works on a particular make and model |
+| [Look and layout](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/look-and-layout) | The start menu, taskbar, Control Panel and colours |
+| [Moving from Windows](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/moving-from-windows) | What was easy, and what could not be found |
+| [Apps and games](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/apps-and-games) | Programs to add, keep or remove |
+| [Privacy and security](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/privacy-and-security) | Questions, checks and suggestions |
+| [Speed and battery](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/speed-and-battery) | Start-up time, memory use, heat and battery life |
+| [Languages and accessibility](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/languages-and-accessibility) | Translations, keyboards, text size and screen readers |
+| [Ideas and requests](https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/ideas-and-requests) | Suggestions, and votes on other people's |
+
+Hardware reports are especially useful at this stage. Try mode is enough to write one, and nothing has to be installed.
+
+Something broken? [Report a problem](https://github.com/Project-Solutions-2026/GlintOS-Download/issues/new/choose). Everything posted on GitHub is public, so leave out names, addresses, serial numbers, passwords and recovery keys, and check photographs before adding them.
+
+GlintOS is free. Anyone who would like to support the work can [donate](https://github.com/Project-Solutions-2026/.github/blob/main/DONATE.md).
+
+---
+
 ## Known limitations
 
 - Hardware testing is at an early stage. Reports from different computers are very welcome.
-- Ubuntu's updates arrive normally, but the parts made for GlintOS do not yet update by themselves. A new version currently has to be downloaded.
 - The installer is available in many languages. GlintOS's own screens, including the Control Panel and Welcome Centre, are in English.
 - There is no guided option for keeping Windows on the same disk.
 - Some Windows software, particularly games with anti-cheat systems and professional creative suites, will not run.
 
-Please report problems on the [Issues](https://github.com/Project-Solutions-2026/GlintOS-Download/issues) page. Include the make and model of the computer, what you were doing at the time, and a photograph of the screen if possible. Remove anything personal from photographs before posting them.
+Found something that is not listed? [Report a problem](https://github.com/Project-Solutions-2026/GlintOS-Download/issues/new/choose).
 
 ---
 
