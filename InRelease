@@ -1,0 +1,20 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: GlintOS
+Label: GlintOS
+Suite: glintos
+Codename: glintos
+Architectures: amd64 all
+Description: Updates for GlintOS
+Date: Thu, 31 Dec 2026 09:11:48 UTC
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 Packages
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec 20 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQRw8Bvvd1Q1Bdaf4R8t56T4WZ2/fQUCazYcVAAKCRAt56T4WZ2/
+fRd2AQDfPsEw5u4bvsT46pFnoUfbt1mfQYAaWUPpOb2yc46YkgEAmZNDnGT+9mCD
+KowU6O+GrtlIIMUtWR9Z5Be30QDJowE=
+=ZIii
+-----END PGP SIGNATURE-----
