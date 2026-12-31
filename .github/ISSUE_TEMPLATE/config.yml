@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+- name: Ask a question
+  url: https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/help-and-questions
+  about: Get help from other people using GlintOS
+- name: Suggest an idea
+  url: https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/ideas-and-requests
+  about: Tell us what should come next
+- name: Report how your computer works
+  url: https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/hardware-reports
+  about: Good and bad results are both useful
+- name: Security
+  url: https://github.com/Project-Solutions-2026/GlintOS-Download/discussions/categories/privacy-and-security
+  about: Do not post the details of a security hole in public
