@@ -1,0 +1,51 @@
+body:
+- type: markdown
+  attributes:
+    value: Say what you were trying to do and what happened. Everything posted here is public. Leave out your name, address, email, serial numbers, passwords and recovery keys, and check pictures before you add them.
+- type: textarea
+  id: question
+  attributes:
+    label: What do you need help with?
+    placeholder: I want to connect a printer, but it does not appear in the list.
+  validations:
+    required: true
+- type: textarea
+  id: tried
+  attributes:
+    label: What have you tried so far?
+  validations:
+    required: false
+- type: dropdown
+  id: where
+  attributes:
+    label: How are you running GlintOS?
+    options:
+    - Installed on a computer
+    - Try mode from a USB stick
+    - Virtual machine
+    - Not running it yet
+  validations:
+    required: true
+- type: input
+  id: computer
+  attributes:
+    label: Computer make and model
+    description: A model number is ideal. Leave out serial numbers.
+    placeholder: Lenovo ThinkPad T480
+  validations:
+    required: false
+- type: input
+  id: version
+  attributes:
+    label: GlintOS version
+    description: Shown in Control Panel, About this computer.
+    placeholder: GlintOS 0.3, Build 1
+  validations:
+    required: false
+- type: textarea
+  id: message
+  attributes:
+    label: Any message shown on screen
+    description: Copy the exact words if you can, or add a photograph.
+  validations:
+    required: false

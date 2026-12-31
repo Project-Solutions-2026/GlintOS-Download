@@ -1,0 +1,60 @@
+body:
+- type: markdown
+  attributes:
+    value: Tell us where the change from Windows was smooth and where it was not. Everything posted here is public. Leave out your name, address, email, serial numbers, passwords and recovery keys, and check pictures before you add them.
+- type: dropdown
+  id: from
+  attributes:
+    label: Which version did you come from?
+    options:
+    - Windows 11
+    - Windows 10
+    - Windows 8 or 8.1
+    - Windows 7 or earlier
+    - I still use Windows alongside it
+  validations:
+    required: true
+- type: textarea
+  id: easy
+  attributes:
+    label: What felt familiar straight away?
+  validations:
+    required: false
+- type: textarea
+  id: lost
+  attributes:
+    label: What did you look for and not find?
+    description: For example a setting, a menu or a keyboard shortcut.
+  validations:
+    required: false
+- type: textarea
+  id: programs
+  attributes:
+    label: Which Windows programs do you still need?
+    description: Say what you use each one for, and whether you found a replacement.
+  validations:
+    required: false
+- type: textarea
+  id: files
+  attributes:
+    label: How did moving your files go?
+  validations:
+    required: false
+- type: dropdown
+  id: stay
+  attributes:
+    label: Would you use GlintOS as your main system?
+    options:
+    - Already do
+    - 'Yes'
+    - Yes, once a few things change
+    - Not yet
+    - 'No'
+  validations:
+    required: false
+- type: textarea
+  id: stopping
+  attributes:
+    label: What is the one thing holding you back?
+  validations:
+    required: false

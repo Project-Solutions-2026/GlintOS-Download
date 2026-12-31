@@ -1,0 +1,79 @@
+body:
+- type: markdown
+  attributes:
+    value: Be as blunt as you like. Answer only the questions you want to. Everything posted here is public. Leave out your name, address, email, serial numbers, passwords and recovery keys, and check pictures before you add them.
+- type: dropdown
+  id: time
+  attributes:
+    label: How long have you used it?
+    options:
+    - Less than an hour
+    - About a day
+    - About a week
+    - Longer
+  validations:
+    required: true
+- type: dropdown
+  id: where
+  attributes:
+    label: How are you running GlintOS?
+    options:
+    - Installed on a computer
+    - Try mode from a USB stick
+    - Virtual machine
+    - Not running it yet
+  validations:
+    required: true
+- type: dropdown
+  id: score
+  attributes:
+    label: Overall, how is it?
+    options:
+    - Very good
+    - Good
+    - Mixed
+    - Poor
+  validations:
+    required: true
+- type: textarea
+  id: best
+  attributes:
+    label: What did you like most?
+  validations:
+    required: false
+- type: textarea
+  id: worst
+  attributes:
+    label: What annoyed you most?
+  validations:
+    required: false
+- type: textarea
+  id: surprise
+  attributes:
+    label: Did anything surprise or confuse you?
+  validations:
+    required: false
+- type: textarea
+  id: one
+  attributes:
+    label: If one thing could be changed tomorrow, what should it be?
+  validations:
+    required: false
+- type: dropdown
+  id: recommend
+  attributes:
+    label: Would you suggest it to a friend who uses Windows?
+    options:
+    - 'Yes'
+    - Yes, but not yet
+    - 'No'
+  validations:
+    required: false
+- type: input
+  id: computer
+  attributes:
+    label: Computer make and model
+    description: A model number is ideal. Leave out serial numbers.
+    placeholder: Lenovo ThinkPad T480
+  validations:
+    required: false

@@ -1,0 +1,58 @@
+body:
+- type: markdown
+  attributes:
+    value: Pictures help a great deal here. Everything posted here is public. Leave out your name, address, email, serial numbers, passwords and recovery keys, and check pictures before you add them.
+- type: dropdown
+  id: part
+  attributes:
+    label: Which parts is this about?
+    options:
+    - Start menu
+    - Taskbar
+    - Control Panel
+    - Welcome Centre
+    - Window frames and buttons
+    - Glass colours
+    - Wallpaper
+    - Icons and text
+    - Sign-in and lock screen
+    - Installer
+    - Try or Install screen
+    description: Choose as many as you like.
+    multiple: true
+  validations:
+    required: true
+- type: textarea
+  id: good
+  attributes:
+    label: What works well?
+  validations:
+    required: false
+- type: textarea
+  id: bad
+  attributes:
+    label: What feels wrong, or gets in the way?
+  validations:
+    required: false
+- type: textarea
+  id: change
+  attributes:
+    label: What would you change?
+    description: Describe how you would expect it to look or behave.
+  validations:
+    required: false
+- type: input
+  id: screen
+  attributes:
+    label: Screen size and scale
+    placeholder: 1920 x 1080 at 125%
+  validations:
+    required: false
+- type: input
+  id: version
+  attributes:
+    label: GlintOS version
+    description: Shown in Control Panel, About this computer.
+    placeholder: GlintOS 0.3, Build 1
+  validations:
+    required: false

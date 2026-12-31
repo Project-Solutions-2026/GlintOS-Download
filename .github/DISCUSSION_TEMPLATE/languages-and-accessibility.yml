@@ -1,0 +1,48 @@
+body:
+- type: markdown
+  attributes:
+    value: GlintOS's own screens are in English at present. If you would like to help translate them, say so here. Everything posted here is public. Leave out your name, address, email, serial numbers, passwords and recovery keys, and check pictures before you add them.
+- type: dropdown
+  id: area
+  attributes:
+    label: What is this about?
+    options:
+    - A wrong or missing translation
+    - Offering to translate
+    - Keyboard layout or typing
+    - Text size or scaling
+    - Screen reader
+    - Contrast or colours
+    - Using it without a mouse
+    - Something else
+    multiple: true
+  validations:
+    required: true
+- type: input
+  id: language
+  attributes:
+    label: Language
+    placeholder: Polish
+  validations:
+    required: false
+- type: textarea
+  id: details
+  attributes:
+    label: What happens now?
+    description: For a translation, give the words shown and the words that should be there.
+  validations:
+    required: true
+- type: textarea
+  id: better
+  attributes:
+    label: What would make it work for you?
+  validations:
+    required: false
+- type: input
+  id: version
+  attributes:
+    label: GlintOS version
+    description: Shown in Control Panel, About this computer.
+    placeholder: GlintOS 0.3, Build 1
+  validations:
+    required: false

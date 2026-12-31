@@ -1,0 +1,47 @@
+body:
+- type: markdown
+  attributes:
+    value: Search first, in case someone has already suggested it, and add your vote there. One idea for each post, please.
+- type: textarea
+  id: need
+  attributes:
+    label: What are you trying to do?
+    description: Describe the need before the solution.
+  validations:
+    required: true
+- type: textarea
+  id: idea
+  attributes:
+    label: What would you like GlintOS to do?
+  validations:
+    required: true
+- type: textarea
+  id: now
+  attributes:
+    label: How do you manage at the moment?
+  validations:
+    required: false
+- type: textarea
+  id: example
+  attributes:
+    label: Have you seen this done well somewhere else?
+  validations:
+    required: false
+- type: dropdown
+  id: matters
+  attributes:
+    label: How much would this matter to you?
+    options:
+    - I would like it
+    - I would use it every week
+    - I cannot switch without it
+  validations:
+    required: true
+- type: checkboxes
+  id: help
+  attributes:
+    label: Could you help with it?
+    options:
+    - label: I can test it
+    - label: I can translate it
+    - label: I can help write instructions

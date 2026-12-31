@@ -1,0 +1,8 @@
+body:
+- type: textarea
+  id: text
+  attributes:
+    label: What is on your mind?
+    description: Everything posted here is public. Leave out your name, address, email, serial numbers, passwords and recovery keys, and check pictures before you add them.
+  validations:
+    required: true

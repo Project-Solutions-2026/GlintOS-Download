@@ -1,0 +1,23 @@
+body:
+- type: markdown
+  attributes:
+    value: Everything posted here is public. Leave out your name, address, email, serial numbers, passwords and recovery keys, and check pictures before you add them.
+- type: textarea
+  id: picture
+  attributes:
+    label: Your picture
+    description: Drag it into this box.
+  validations:
+    required: true
+- type: input
+  id: colour
+  attributes:
+    label: Glass colour and wallpaper
+  validations:
+    required: false
+- type: textarea
+  id: changes
+  attributes:
+    label: What did you change, and how?
+  validations:
+    required: false
