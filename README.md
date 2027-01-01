@@ -145,10 +145,8 @@ Restore points are not a backup of your personal files. Use Kup, or copy importa
 | Music, video and photos | VLC, Kdenlive, Pinta, Kamoso |
 | Security and backup | KeePassXC, Timeshift, Kup |
 | Help and compatibility | RustDesk for remote help, Bottles for Windows programs |
-| Games | Solitaire, Minesweeper, Mahjong, Chess, Reversi, and RetroArch with emulators for older consoles |
+| Games | Solitaire, Minesweeper, Mahjong, Chess, Reversi and a falling-blocks game |
 | Project Solutions | Solutions Hub |
-
-RetroArch is supplied without games or console system files.
 
 Optional groups can be added from the Welcome Centre:
 
@@ -174,9 +172,7 @@ GlintOS does not run on ARM computers or on Macs with Apple silicon.
 
 ## Download
 
-> **Build 1 is being prepared.** The commands below will start working when it is published on the [Releases](https://github.com/Project-Solutions-2026/GlintOS-Download/releases) page.
-
-GlintOS is downloaded from the command line. The file is 5.4 GB and is supplied in three parts, which the commands below fetch and join. Allow about 12 GB of free space while this is done.
+GlintOS is downloaded from the command line. The file is 5.1 GB and is supplied in three parts, which the commands below fetch and join. Allow about 12 GB of free space while this is done.
 
 ### Windows 10 and Windows 11
 
@@ -220,7 +216,11 @@ Calculate the checksum with `sha256sum GlintOS-0.3-amd64.iso` on Linux, or `shas
 
 ### Checking the download
 
-The result must match the checksum shown here when Build 1 is published.
+The result must match this line exactly:
+
+```
+43dbaed47541db9d7fbe5036c12259ff4f0b7dc7f3cdc9698949ff7b86d36c03
+```
 
 If it matches, the three `.part` files can be deleted. If it does not, the download is damaged or incomplete. Delete the files and start again, and do not install from them.
 
@@ -309,6 +309,7 @@ GlintOS is free. Anyone who would like to support the work can [donate](https://
 - Hardware testing is at an early stage. Reports from different computers are very welcome.
 - The installer is available in many languages. GlintOS's own screens, including the Control Panel and Welcome Centre, are in English.
 - There is no guided option for keeping Windows on the same disk.
+- Apps can be added from the Welcome Centre once GlintOS is installed. In Try mode everything is held in memory, which leaves no room for large programs.
 - Some Windows software, particularly games with anti-cheat systems and professional creative suites, will not run.
 
 Found something that is not listed? [Report a problem](https://github.com/Project-Solutions-2026/GlintOS-Download/issues/new/choose).
